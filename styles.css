@@ -1,0 +1,38 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body{
+     font-family: 'Roboto', sans-serif; 
+     background-color: #fff5f8;
+}
+
+.header{
+    background-color: #ffedd5;
+    padding: 30px;
+    text-align: center;
+}
+
+.main-title { color: #c2410c; }
+.subtitle { color: #c2410c; text-align: center; }
+
+/* THIS IS THE MAGIC FOR INSTRUCTION 3 */
+.menu-list{
+    text-align: center; 
+    padding: 0;
+}
+
+ .menu-item { 
+display: inline-block; */ makes them go side by side */
+background-color: white;
+width: 250px;
+margin: 10px;
+padding: 15px;
+border-radius: 8px;
+box-shadow: 0 2px 5px gray;
+vertical-align: top;
+}
+
+.paragraph{
+    color: #444;
+    font-size: 14px;
+}
